@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A clean, modern developer portfolio for showcasing projects, skills, and contact links."
+    />
+    <title>Portfolio | Creative Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Go to home">
+          <span class="brand-mark">J</span>
+          <span>Jinhong</span>
+        </a>
+        <nav class="nav-links" aria-label="Portfolio sections">
+          <a href="#work">Work</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow">Full-stack builder - clean product thinker</p>
+            <h1 id="hero-title">I build polished web experiences that feel fast, useful, and human.</h1>
+            <p class="hero-text">
+              Developer focused on React, thoughtful interfaces, and practical AI-powered products.
+              I like turning ambitious ideas into sharp, reliable software.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#work">View projects</a>
+              <a class="button secondary" href="mailto:hello@example.com">Get in touch</a>
+            </div>
+          </div>
+
+          <div class="visual-panel" aria-label="Animated portfolio visual">
+            <canvas id="signalCanvas" width="640" height="520"></canvas>
+            <div class="status-card top">
+              <span class="dot"></span>
+              Available for select projects
+            </div>
+            <div class="status-card bottom">
+              <strong>24ms</strong>
+              Interaction budget
+            </div>
+          </div>
+        </section>
+
+        <section class="section intro-grid" aria-label="Portfolio highlights">
+          <article>
+            <span class="metric">12+</span>
+            <p>product prototypes shipped across hackathons, coursework, and independent builds.</p>
+          </article>
+          <article>
+            <span class="metric">3</span>
+            <p>core strengths: frontend craft, backend integration, and AI workflow design.</p>
+          </article>
+          <article>
+            <span class="metric">100%</span>
+            <p>focused on usable software with clean code, accessible UI, and clear outcomes.</p>
+          </article>
+        </section>
+
+        <section class="section" id="work" aria-labelledby="work-title">
+          <div class="section-heading">
+            <p class="eyebrow">Selected work</p>
+            <h2 id="work-title">Projects with a product mindset.</h2>
+          </div>
+          <div class="project-grid">
+            <article class="project-card featured">
+              <div>
+                <p class="project-type">AI web app</p>
+                <h3>Arrive</h3>
+                <p>
+                  A conversational settlement-services assistant that matches newcomers in Canada
+                  with verified local resources.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span>React</span>
+                <span>Vite</span>
+                <span>IBM watsonx</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div>
+                <p class="project-type">Dashboard</p>
+                <h3>Signal Desk</h3>
+                <p>
+                  A crisp operations dashboard concept for tracking queue health, incidents, and
+                  response times.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span>UI Design</span>
+                <span>Charts</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div>
+                <p class="project-type">Developer tool</p>
+                <h3>Launch Notes</h3>
+                <p>
+                  A release-note generator that turns commit summaries into clear updates for
+                  product teams.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span>Node.js</span>
+                <span>Automation</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section split-section" id="skills" aria-labelledby="skills-title">
+          <div class="section-heading">
+            <p class="eyebrow">Skills</p>
+            <h2 id="skills-title">Practical tools for shipping.</h2>
+          </div>
+          <div class="skills-list">
+            <div>
+              <h3>Frontend</h3>
+              <p>React, Vite, responsive CSS, accessibility, design systems, interface polish.</p>
+            </div>
+            <div>
+              <h3>Backend</h3>
+              <p>Node.js, serverless APIs, REST integrations, streaming responses, data validation.</p>
+            </div>
+            <div>
+              <h3>AI Products</h3>
+              <p>Prompt design, grounded responses, fallback flows, eval scripts, safety constraints.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Have a project worth building?</h2>
+          <p>
+            Send a note with what you are making, what is blocked, and what a successful first
+            version should accomplish.
+          </p>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:hello@example.com">Email me</a>
+            <a class="button secondary" href="https://github.com/jinhong5">GitHub</a>
+            <a class="button secondary" href="https://www.linkedin.com">LinkedIn</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
